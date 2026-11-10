@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+checkpoints/
+.pytest_cache/
+node_modules/
+.env
+*.log
+build/
+dist/
+.DS_Store
+*.zip
+*.tar.gz
+*.gguf

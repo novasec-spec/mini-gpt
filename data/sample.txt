@@ -1,0 +1,20 @@
+Once upon a time there was a small village by the river. People there loved stories,
+songs, and simple machines. Every morning the baker made bread. Every evening the
+children asked for one more tale.
+
+A student named Mira wanted to build a tiny language model. She collected sentences,
+split them into characters, and taught a network to guess the next character. First
+the model wrote nonsense. Then it copied short words. Later it almost sounded like
+the village stories.
+
+The river kept moving. Mira kept training. Loss went down, slowly. The model learned
+that "once upon a time" is often followed by a person, a place, or a problem to solve.
+
+Here are more lines so the model has enough text to copy patterns from:
+the cat sat on the mat
+the dog ran in the park
+the sun is warm and the night is quiet
+hello world, this is mini gpt
+python can tokenize text and train a small transformer
+next token prediction is the training task
+feed data, encode characters, train, then generate
